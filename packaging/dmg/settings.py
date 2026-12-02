@@ -5,7 +5,8 @@ root = Path(os.environ.get("DMGBUILD_ROOT", Path.cwd()))
 app_path = root / "releases/darwin/universal/Bufflehead.app"
 bg_path = root / "packaging/dmg/background.jpg"
 
-format = "UDBZ"
+# zlib-compressed; UDBZ (bzip2) was removed from supported formats in newer dmgbuild releases.
+format = "UDZO"
 size = None
 files = [str(app_path)]
 symlinks = {"Applications": "/Applications"}
