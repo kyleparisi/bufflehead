@@ -1,6 +1,6 @@
 # DuckDB 2 upgrade
 
-Bufflehead uses duckdb-go v2.20000.0 (DuckDB 2.0.0). The Mac App Store engine's
+Bufflehead uses duckdb-go v2.20001.0 (DuckDB 2.0.1). The Mac App Store engine's
 source pin and its statically linked extensions live in `packaging/duckdb.json`;
 `bin/build-duckdb-mas`, `bin/prepare-mas-bundle`, `bin/collect-licenses` and the
 `build-mas.yml` workflow all read it.
@@ -26,7 +26,7 @@ CGO_LDFLAGS="-L$engine -lduckdb -lc++ -lm" \
   go test -tags mas,duckdb_use_static_lib,duckdb_mas_engine ./internal/db
 ```
 
-This asserts the engine reports v2.0.0, refuses `INSTALL`/`LOAD` of external
+This asserts the engine reports v2.0.1, refuses `INSTALL`/`LOAD` of external
 extensions, and still has the built-in JSON extension. `build-mas.yml` runs it
 for the runner's architecture before signing.
 

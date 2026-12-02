@@ -25,7 +25,7 @@ on:
         default: false
 
 env:
-  DUCKDB_COMMIT: d54cbbe3df17e8e5ce68312f483b4155836112aa   # v2.0.0; must match packaging/duckdb.json
+  DUCKDB_COMMIT: 8d78114e90a53823803660bf821f6073ac87da8c   # v2.0.1; must match packaging/duckdb.json
 
 jobs:
   build:

@@ -129,7 +129,7 @@ fresh `CFBundleVersion` automatically. The signed `.pkg` is also kept as the
 
 ```bash
 # Once per engine change (needs Xcode, cmake, ninja; a DuckDB checkout at
-# d54cbbe3df17e8e5ce68312f483b4155836112aa, DuckDB 2.0.0):
+# 8d78114e90a53823803660bf821f6073ac87da8c, DuckDB 2.0.1):
 ./bin/build-duckdb-mas --source ~/src/duckdb --output ~/build/duckdb-arm64  --arch arm64  --jobs 8
 ./bin/build-duckdb-mas --source ~/src/duckdb --output ~/build/duckdb-x86_64 --arch x86_64 --jobs 8
 

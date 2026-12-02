@@ -12,8 +12,8 @@ import (
 func TestMASEngineRejectsExternalExtensions(t *testing.T) {
 	db := setupTestDB(t)
 	var version string
-	if err := db.conn.QueryRow("SELECT version()").Scan(&version); err != nil || version != "v2.0.0" {
-		t.Fatalf("expected release engine v2.0.0, got %q, %v", version, err)
+	if err := db.conn.QueryRow("SELECT version()").Scan(&version); err != nil || version != "v2.0.1" {
+		t.Fatalf("expected release engine v2.0.1, got %q, %v", version, err)
 	}
 	for _, query := range []string{"LOAD httpfs", "INSTALL httpfs"} {
 		ctx, cancel := context.WithTimeout(context.Background(), 5*time.Second)
