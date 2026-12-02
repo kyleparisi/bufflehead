@@ -4,7 +4,7 @@
     "arm64"
   ],
   "tags": "mas,duckdb_use_static_lib",
-  "go_modules": 103,
+  "go_modules": 102,
   "components": [
     {
       "component": "cloud.google.com/go",
@@ -361,18 +361,8 @@
       ]
     },
     {
-      "component": "github.com/davecgh/go-spew",
-      "version": "v1.1.2-0.20180830191138-d8f796af33cc",
-      "files": [
-        {
-          "path": "LICENSE",
-          "sha256": "1b93a317849ee09d3d7e4f1d20c2b78ddb230b4becb12d7c224c927b9d470251"
-        }
-      ]
-    },
-    {
       "component": "github.com/duckdb/duckdb-go-bindings",
-      "version": "v0.20000.0",
+      "version": "v0.20001.0",
       "files": [
         {
           "path": "LICENSE",
@@ -382,7 +372,7 @@
     },
     {
       "component": "github.com/duckdb/duckdb-go/v2",
-      "version": "v2.20000.0",
+      "version": "v2.20001.0",
       "files": [
         {
           "path": "LICENSE",
@@ -466,11 +456,19 @@
     },
     {
       "component": "github.com/goccy/go-json",
-      "version": "v0.10.5",
+      "version": "v0.12.0",
       "files": [
         {
           "path": "LICENSE",
           "sha256": "a707cd425201945d57500566c47c74dc9fb8cd02ef91b9a761abddeb2401e6a7"
+        },
+        {
+          "path": "jsontext/internal/stdtest/LICENSE",
+          "sha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+        },
+        {
+          "path": "v2/internal/stdtest/LICENSE",
+          "sha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
         }
       ]
     },
@@ -602,7 +600,7 @@
     },
     {
       "component": "github.com/klauspost/compress",
-      "version": "v1.18.3",
+      "version": "v1.19.2",
       "files": [
         {
           "path": "LICENSE",
@@ -700,21 +698,11 @@
     },
     {
       "component": "github.com/pierrec/lz4/v4",
-      "version": "v4.1.25",
+      "version": "v4.1.33",
       "files": [
         {
           "path": "LICENSE",
           "sha256": "6a358d2540ca14048f02d366f23787c0a480157e58f058113f0e27168dd4e447"
-        }
-      ]
-    },
-    {
-      "component": "github.com/pmezard/go-difflib",
-      "version": "v1.0.1-0.20181226105442-5d4384ee4fb2",
-      "files": [
-        {
-          "path": "LICENSE",
-          "sha256": "2eb550be6801c1ea434feba53bf6d12e7c71c90253e0a9de4a4f46cf88b56477"
         }
       ]
     },
@@ -772,7 +760,7 @@
     },
     {
       "component": "github.com/stretchr/objx",
-      "version": "v0.5.2",
+      "version": "v0.5.3",
       "files": [
         {
           "path": "LICENSE",
@@ -782,11 +770,19 @@
     },
     {
       "component": "github.com/stretchr/testify",
-      "version": "v1.11.1",
+      "version": "v1.12.1",
       "files": [
         {
           "path": "LICENSE",
           "sha256": "f8e536c1c7b695810427095dc85f5f80d44ff7c10535e8a9486cf393e2599189"
+        },
+        {
+          "path": "internal/difflib/LICENSE",
+          "sha256": "c615fb76b7891c9b36b0e352c111d5a2fe77c0111e4129a23659b25b26c3fdd2"
+        },
+        {
+          "path": "internal/spew/LICENSE",
+          "sha256": "1b93a317849ee09d3d7e4f1d20c2b78ddb230b4becb12d7c224c927b9d470251"
         }
       ]
     },
@@ -901,6 +897,20 @@
         {
           "path": "LICENSE",
           "sha256": "1ae07514be1d7bb33f0698f8d91fb51b8b9fe1463157ec1c72081a49b9bc6f40"
+        }
+      ]
+    },
+    {
+      "component": "go.yaml.in/yaml/v3",
+      "version": "v3.0.6",
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "d18f6323b71b0b768bb5e9616e36da390fbd39369a81807cca352de4e4e6aa0b"
+        },
+        {
+          "path": "NOTICE",
+          "sha256": "f6c2dd3a67b576eafb89b80200b8b1627230bf3821a0c14cb99a22ac19107d00"
         }
       ]
     },
@@ -1226,7 +1236,7 @@
     },
     {
       "component": "DuckDB including bundled third-party sources",
-      "version": "v2.0.0 d54cbbe3df17e8e5ce68312f483b4155836112aa",
+      "version": "v2.0.1 8d78114e90a53823803660bf821f6073ac87da8c",
       "files": [
         {
           "path": "LICENSE",

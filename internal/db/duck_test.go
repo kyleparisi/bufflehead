@@ -3,6 +3,7 @@ package db
 import (
 	"bytes"
 	"context"
+	"encoding/json"
 	"math/big"
 	"os"
 	"path/filepath"
@@ -48,6 +49,27 @@ func TestNew(t *testing.T) {
 	db := setupTestDB(t)
 	if db == nil {
 		t.Fatal("expected non-nil DB")
+	}
+}
+
+func TestDuckDBVersionMatchesPin(t *testing.T) {
+	data, err := os.ReadFile(filepath.Join("..", "..", "packaging", "duckdb.json"))
+	if err != nil {
+		t.Fatal(err)
+	}
+	var lock struct {
+		Version string `json:"version"`
+	}
+	if err := json.Unmarshal(data, &lock); err != nil {
+		t.Fatal(err)
+	}
+	db := setupTestDB(t)
+	var got string
+	if err := db.conn.QueryRow("SELECT version()").Scan(&got); err != nil {
+		t.Fatal(err)
+	}
+	if want := "v" + lock.Version; got != want {
+		t.Fatalf("DuckDB version() = %q, want %q (from packaging/duckdb.json)", got, want)
 	}
 }
 

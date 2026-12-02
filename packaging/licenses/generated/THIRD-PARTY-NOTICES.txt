@@ -8035,27 +8035,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
 ==============================================================================
-github.com/davecgh/go-spew v1.1.2-0.20180830191138-d8f796af33cc — LICENSE
-==============================================================================
-ISC License
-
-Copyright (c) 2012-2016 Dave Collins <dave@davec.name>
-
-Permission to use, copy, modify, and/or distribute this software for any
-purpose with or without fee is hereby granted, provided that the above
-copyright notice and this permission notice appear in all copies.
-
-THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
-WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
-MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
-ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
-WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
-ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
-OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
-
-
-==============================================================================
-github.com/duckdb/duckdb-go-bindings v0.20000.0 — LICENSE
+github.com/duckdb/duckdb-go-bindings v0.20001.0 — LICENSE
 ==============================================================================
 Copyright 2018-2026 Stichting DuckDB Foundation
 
@@ -8067,7 +8047,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 
 ==============================================================================
-github.com/duckdb/duckdb-go/v2 v2.20000.0 — LICENSE
+github.com/duckdb/duckdb-go/v2 v2.20001.0 — LICENSE
 ==============================================================================
 Copyright 2019-2024 Marc Boeker
 Copyright 2025-2026 Stichting DuckDB Foundation
@@ -9140,7 +9120,7 @@ THE SOFTWARE.
 
 
 ==============================================================================
-github.com/goccy/go-json v0.10.5 — LICENSE
+github.com/goccy/go-json v0.12.0 — LICENSE
 ==============================================================================
 MIT License
 
@@ -9163,6 +9143,70 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+
+==============================================================================
+github.com/goccy/go-json v0.12.0 — jsontext/internal/stdtest/LICENSE
+==============================================================================
+Copyright 2009 The Go Authors.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are
+met:
+
+   * Redistributions of source code must retain the above copyright
+notice, this list of conditions and the following disclaimer.
+   * Redistributions in binary form must reproduce the above
+copyright notice, this list of conditions and the following disclaimer
+in the documentation and/or other materials provided with the
+distribution.
+   * Neither the name of Google LLC nor the names of its
+contributors may be used to endorse or promote products derived from
+this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+"AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+
+==============================================================================
+github.com/goccy/go-json v0.12.0 — v2/internal/stdtest/LICENSE
+==============================================================================
+Copyright 2009 The Go Authors.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are
+met:
+
+   * Redistributions of source code must retain the above copyright
+notice, this list of conditions and the following disclaimer.
+   * Redistributions in binary form must reproduce the above
+copyright notice, this list of conditions and the following disclaimer
+in the documentation and/or other materials provided with the
+distribution.
+   * Neither the name of Google LLC nor the names of its
+contributors may be used to endorse or promote products derived from
+this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+"AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
 ==============================================================================
@@ -10463,7 +10507,7 @@ WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 
 ==============================================================================
-github.com/klauspost/compress v1.18.3 — LICENSE
+github.com/klauspost/compress v1.19.2 — LICENSE
 ==============================================================================
 Copyright (c) 2012 The Go Authors. All rights reserved.
 Copyright (c) 2019 Klaus Post. All rights reserved.
@@ -10772,7 +10816,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 
 ==============================================================================
-github.com/klauspost/compress v1.18.3 — gzhttp/LICENSE
+github.com/klauspost/compress v1.19.2 — gzhttp/LICENSE
 ==============================================================================
                                  Apache License
                            Version 2.0, January 2004
@@ -10978,7 +11022,7 @@ github.com/klauspost/compress v1.18.3 — gzhttp/LICENSE
 
 
 ==============================================================================
-github.com/klauspost/compress v1.18.3 — internal/lz4ref/LICENSE
+github.com/klauspost/compress v1.19.2 — internal/lz4ref/LICENSE
 ==============================================================================
 Copyright (c) 2015, Pierre Curto
 All rights reserved.
@@ -11011,7 +11055,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
 ==============================================================================
-github.com/klauspost/compress v1.18.3 — internal/snapref/LICENSE
+github.com/klauspost/compress v1.19.2 — internal/snapref/LICENSE
 ==============================================================================
 Copyright (c) 2011 The Snappy-Go Authors. All rights reserved.
 
@@ -11043,7 +11087,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
 ==============================================================================
-github.com/klauspost/compress v1.18.3 — s2/LICENSE
+github.com/klauspost/compress v1.19.2 — s2/LICENSE
 ==============================================================================
 Copyright (c) 2011 The Snappy-Go Authors. All rights reserved.
 Copyright (c) 2019 Klaus Post. All rights reserved.
@@ -11076,7 +11120,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
 ==============================================================================
-github.com/klauspost/compress v1.18.3 — s2/cmd/internal/filepathx/LICENSE
+github.com/klauspost/compress v1.19.2 — s2/cmd/internal/filepathx/LICENSE
 ==============================================================================
 Copyright 2016 The filepathx Authors
 
@@ -11088,7 +11132,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 
 ==============================================================================
-github.com/klauspost/compress v1.18.3 — s2/cmd/internal/readahead/LICENSE
+github.com/klauspost/compress v1.19.2 — s2/cmd/internal/readahead/LICENSE
 ==============================================================================
 The MIT License (MIT)
 
@@ -11115,7 +11159,7 @@ SOFTWARE.
 
 
 ==============================================================================
-github.com/klauspost/compress v1.18.3 — snappy/AUTHORS
+github.com/klauspost/compress v1.19.2 — snappy/AUTHORS
 ==============================================================================
 # This is the official list of Snappy-Go authors for copyright purposes.
 # This file is distinct from the CONTRIBUTORS files.
@@ -11138,7 +11182,7 @@ Sebastien Binet <seb.binet@gmail.com>
 
 
 ==============================================================================
-github.com/klauspost/compress v1.18.3 — snappy/LICENSE
+github.com/klauspost/compress v1.19.2 — snappy/LICENSE
 ==============================================================================
 Copyright (c) 2011 The Snappy-Go Authors. All rights reserved.
 
@@ -11170,7 +11214,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
 ==============================================================================
-github.com/klauspost/compress v1.18.3 — snappy/xerial/LICENSE
+github.com/klauspost/compress v1.19.2 — snappy/xerial/LICENSE
 ==============================================================================
 The MIT License (MIT)
 
@@ -11197,7 +11241,7 @@ SOFTWARE.
 
 
 ==============================================================================
-github.com/klauspost/compress v1.18.3 — zstd/internal/xxhash/LICENSE.txt
+github.com/klauspost/compress v1.19.2 — zstd/internal/xxhash/LICENSE.txt
 ==============================================================================
 Copyright (c) 2016 Caleb Spare
 
@@ -11760,7 +11804,7 @@ SOFTWARE.
 
 
 ==============================================================================
-github.com/pierrec/lz4/v4 v4.1.25 — LICENSE
+github.com/pierrec/lz4/v4 v4.1.33 — LICENSE
 ==============================================================================
 Copyright (c) 2015, Pierre Curto
 All rights reserved.
@@ -11790,38 +11834,6 @@ CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
 OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
-
-
-==============================================================================
-github.com/pmezard/go-difflib v1.0.1-0.20181226105442-5d4384ee4fb2 — LICENSE
-==============================================================================
-Copyright (c) 2013, Patrick Mezard
-All rights reserved.
-
-Redistribution and use in source and binary forms, with or without
-modification, are permitted provided that the following conditions are
-met:
-
-    Redistributions of source code must retain the above copyright
-notice, this list of conditions and the following disclaimer.
-    Redistributions in binary form must reproduce the above copyright
-notice, this list of conditions and the following disclaimer in the
-documentation and/or other materials provided with the distribution.
-    The names of its contributors may not be used to endorse or promote
-products derived from this software without specific prior written
-permission.
-
-THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS
-IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED
-TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A
-PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED
-TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
-PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
-LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
-NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
-SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
 ==============================================================================
@@ -12211,7 +12223,7 @@ github.com/segmentio/encoding v0.5.4 — json/fuzz/LICENSE
 
 
 ==============================================================================
-github.com/stretchr/objx v0.5.2 — LICENSE
+github.com/stretchr/objx v0.5.3 — LICENSE
 ==============================================================================
 The MIT License
 
@@ -12238,7 +12250,7 @@ SOFTWARE.
 
 
 ==============================================================================
-github.com/stretchr/testify v1.11.1 — LICENSE
+github.com/stretchr/testify v1.12.1 — LICENSE
 ==============================================================================
 MIT License
 
@@ -12261,6 +12273,57 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+
+==============================================================================
+github.com/stretchr/testify v1.12.1 — internal/difflib/LICENSE
+==============================================================================
+Copyright (c) 2013, Patrick Mezard
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are
+met:
+
+    Redistributions of source code must retain the above copyright
+notice, this list of conditions and the following disclaimer.
+    Redistributions in binary form must reproduce the above copyright
+notice, this list of conditions and the following disclaimer in the
+documentation and/or other materials provided with the distribution.
+    The names of its contributors may not be used to endorse or promote
+products derived from this software without specific prior written
+permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS
+IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED
+TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A
+PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED
+TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
+PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
+LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+==============================================================================
+github.com/stretchr/testify v1.12.1 — internal/spew/LICENSE
+==============================================================================
+ISC License
+
+Copyright (c) 2012-2016 Dave Collins <dave@davec.name>
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 
 
 ==============================================================================
@@ -13808,6 +13871,79 @@ DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
 THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+==============================================================================
+go.yaml.in/yaml/v3 v3.0.6 — LICENSE
+==============================================================================
+
+This project is covered by two different licenses: MIT and Apache.
+
+#### MIT License ####
+
+The following files were ported to Go from C files of libyaml, and thus
+are still covered by their original MIT license, with the additional
+copyright staring in 2011 when the project was ported over:
+
+    apic.go emitterc.go parserc.go readerc.go scannerc.go
+    writerc.go yamlh.go yamlprivateh.go
+
+Copyright (c) 2006-2010 Kirill Simonov
+Copyright (c) 2006-2011 Kirill Simonov
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to deal in
+the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies
+of the Software, and to permit persons to whom the Software is furnished to do
+so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+### Apache License ###
+
+All the remaining project files are covered by the Apache license:
+
+Copyright (c) 2011-2019 Canonical Ltd
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+
+
+==============================================================================
+go.yaml.in/yaml/v3 v3.0.6 — NOTICE
+==============================================================================
+Copyright 2011-2016 Canonical Ltd.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+
 
 ==============================================================================
 golang.org/x/crypto v0.54.0 — LICENSE
@@ -16100,7 +16236,7 @@ OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR
 PERFORMANCE OF THIS SOFTWARE.
 
 ==============================================================================
-DuckDB including bundled third-party sources v2.0.0 d54cbbe3df17e8e5ce68312f483b4155836112aa — LICENSE
+DuckDB including bundled third-party sources v2.0.1 8d78114e90a53823803660bf821f6073ac87da8c — LICENSE
 ==============================================================================
 Copyright 2018-2026 Stichting DuckDB Foundation
 
@@ -16112,7 +16248,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 
 ==============================================================================
-DuckDB including bundled third-party sources v2.0.0 d54cbbe3df17e8e5ce68312f483b4155836112aa — src/include/duckdb/storage/compression/alp/algorithm/LICENSE
+DuckDB including bundled third-party sources v2.0.1 8d78114e90a53823803660bf821f6073ac87da8c — src/include/duckdb/storage/compression/alp/algorithm/LICENSE
 ==============================================================================
 MIT License
 
@@ -16137,7 +16273,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ==============================================================================
-DuckDB including bundled third-party sources v2.0.0 d54cbbe3df17e8e5ce68312f483b4155836112aa — src/include/duckdb/storage/compression/alprd/algorithm/LICENSE
+DuckDB including bundled third-party sources v2.0.1 8d78114e90a53823803660bf821f6073ac87da8c — src/include/duckdb/storage/compression/alprd/algorithm/LICENSE
 ==============================================================================
 MIT License
 
@@ -16162,7 +16298,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ==============================================================================
-DuckDB including bundled third-party sources v2.0.0 d54cbbe3df17e8e5ce68312f483b4155836112aa — third_party/brotli/LICENSE
+DuckDB including bundled third-party sources v2.0.1 8d78114e90a53823803660bf821f6073ac87da8c — third_party/brotli/LICENSE
 ==============================================================================
 Copyright (c) 2009, 2010, 2013-2016 by the Brotli Authors.
 
@@ -16186,7 +16322,7 @@ THE SOFTWARE.
 
 
 ==============================================================================
-DuckDB including bundled third-party sources v2.0.0 d54cbbe3df17e8e5ce68312f483b4155836112aa — third_party/concurrentqueue/LICENSE
+DuckDB including bundled third-party sources v2.0.1 8d78114e90a53823803660bf821f6073ac87da8c — third_party/concurrentqueue/LICENSE
 ==============================================================================
 This license file applies to everything in this repository except that which
 is explicitly annotated as being written by other authors, i.e. the Boost
@@ -16252,7 +16388,7 @@ DEALINGS IN THE SOFTWARE.
 
 
 ==============================================================================
-DuckDB including bundled third-party sources v2.0.0 d54cbbe3df17e8e5ce68312f483b4155836112aa — third_party/fast_float/LICENSE
+DuckDB including bundled third-party sources v2.0.1 8d78114e90a53823803660bf821f6073ac87da8c — third_party/fast_float/LICENSE
 ==============================================================================
 Permission is hereby granted, free of charge, to any
 person obtaining a copy of this software and associated
@@ -16280,7 +16416,7 @@ DEALINGS IN THE SOFTWARE.
 
 
 ==============================================================================
-DuckDB including bundled third-party sources v2.0.0 d54cbbe3df17e8e5ce68312f483b4155836112aa — third_party/fastpforlib/LICENSE
+DuckDB including bundled third-party sources v2.0.1 8d78114e90a53823803660bf821f6073ac87da8c — third_party/fastpforlib/LICENSE
 ==============================================================================
 Apache License
 Version 2.0, January 2004
@@ -16475,7 +16611,7 @@ third-party archives.
    limitations under the License.
 
 ==============================================================================
-DuckDB including bundled third-party sources v2.0.0 d54cbbe3df17e8e5ce68312f483b4155836112aa — third_party/fmt/LICENSE
+DuckDB including bundled third-party sources v2.0.1 8d78114e90a53823803660bf821f6073ac87da8c — third_party/fmt/LICENSE
 ==============================================================================
 Copyright (c) 2012 - present, Victor Zverovich
 
@@ -16507,7 +16643,7 @@ without including the above copyright and permission notices.
 
 
 ==============================================================================
-DuckDB including bundled third-party sources v2.0.0 d54cbbe3df17e8e5ce68312f483b4155836112aa — third_party/fsst/LICENSE
+DuckDB including bundled third-party sources v2.0.1 8d78114e90a53823803660bf821f6073ac87da8c — third_party/fsst/LICENSE
 ==============================================================================
 MIT License
 
@@ -16533,7 +16669,7 @@ SOFTWARE.
 
 
 ==============================================================================
-DuckDB including bundled third-party sources v2.0.0 d54cbbe3df17e8e5ce68312f483b4155836112aa — third_party/httplib/LICENSE
+DuckDB including bundled third-party sources v2.0.1 8d78114e90a53823803660bf821f6073ac87da8c — third_party/httplib/LICENSE
 ==============================================================================
 The MIT License (MIT)
 
@@ -16560,7 +16696,7 @@ SOFTWARE.
 
 
 ==============================================================================
-DuckDB including bundled third-party sources v2.0.0 d54cbbe3df17e8e5ce68312f483b4155836112aa — third_party/hyperloglog/LICENSE
+DuckDB including bundled third-party sources v2.0.1 8d78114e90a53823803660bf821f6073ac87da8c — third_party/hyperloglog/LICENSE
 ==============================================================================
 Copyright (c) 2012 Art.sy, Inc.
 
@@ -16583,7 +16719,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ==============================================================================
-DuckDB including bundled third-party sources v2.0.0 d54cbbe3df17e8e5ce68312f483b4155836112aa — third_party/jaro_winkler/LICENSE
+DuckDB including bundled third-party sources v2.0.1 8d78114e90a53823803660bf821f6073ac87da8c — third_party/jaro_winkler/LICENSE
 ==============================================================================
 Copyright © 2022 Max Bachmann
 
@@ -16608,7 +16744,7 @@ WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 
 ==============================================================================
-DuckDB including bundled third-party sources v2.0.0 d54cbbe3df17e8e5ce68312f483b4155836112aa — third_party/jemalloc/LICENSE
+DuckDB including bundled third-party sources v2.0.1 8d78114e90a53823803660bf821f6073ac87da8c — third_party/jemalloc/LICENSE
 ==============================================================================
 Unless otherwise specified, files in the jemalloc source distribution are
 subject to the following license:
@@ -16640,7 +16776,7 @@ ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
 ==============================================================================
-DuckDB including bundled third-party sources v2.0.0 d54cbbe3df17e8e5ce68312f483b4155836112aa — third_party/lz4/LICENSE
+DuckDB including bundled third-party sources v2.0.1 8d78114e90a53823803660bf821f6073ac87da8c — third_party/lz4/LICENSE
 ==============================================================================
 LZ4 Library
 Copyright (c) 2011-2020, Yann Collet
@@ -16668,7 +16804,7 @@ ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ==============================================================================
-DuckDB including bundled third-party sources v2.0.0 d54cbbe3df17e8e5ce68312f483b4155836112aa — third_party/mbedtls/LICENSE
+DuckDB including bundled third-party sources v2.0.1 8d78114e90a53823803660bf821f6073ac87da8c — third_party/mbedtls/LICENSE
 ==============================================================================
 Mbed TLS files are provided under a dual [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html)
 OR [GPL-2.0-or-later](https://spdx.org/licenses/GPL-2.0-or-later.html) license.
@@ -17226,7 +17362,7 @@ Public License instead of this License.
 
 
 ==============================================================================
-DuckDB including bundled third-party sources v2.0.0 d54cbbe3df17e8e5ce68312f483b4155836112aa — third_party/miniz/LICENSE
+DuckDB including bundled third-party sources v2.0.1 8d78114e90a53823803660bf821f6073ac87da8c — third_party/miniz/LICENSE
 ==============================================================================
 Copyright 2013-2014 RAD Game Tools and Valve Software
 Copyright 2010-2014 Rich Geldreich and Tenacious Software LLC
@@ -17253,7 +17389,7 @@ THE SOFTWARE.
 
 
 ==============================================================================
-DuckDB including bundled third-party sources v2.0.0 d54cbbe3df17e8e5ce68312f483b4155836112aa — third_party/parquet/LICENSE
+DuckDB including bundled third-party sources v2.0.1 8d78114e90a53823803660bf821f6073ac87da8c — third_party/parquet/LICENSE
 ==============================================================================
 
                                  Apache License
@@ -17475,7 +17611,7 @@ License: http://www.apache.org/licenses/LICENSE-2.0
 
 
 ==============================================================================
-DuckDB including bundled third-party sources v2.0.0 d54cbbe3df17e8e5ce68312f483b4155836112aa — third_party/pcg/LICENSE
+DuckDB including bundled third-party sources v2.0.1 8d78114e90a53823803660bf821f6073ac87da8c — third_party/pcg/LICENSE
 ==============================================================================
 Copyright (c) 2014-2017 Melissa O'Neill and PCG Project contributors
 
@@ -17498,7 +17634,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ==============================================================================
-DuckDB including bundled third-party sources v2.0.0 d54cbbe3df17e8e5ce68312f483b4155836112aa — third_party/pdqsort/LICENSE
+DuckDB including bundled third-party sources v2.0.1 8d78114e90a53823803660bf821f6073ac87da8c — third_party/pdqsort/LICENSE
 ==============================================================================
 Copyright (c) 2021 Orson Peters <orsonpeters@gmail.com>
 
@@ -17519,7 +17655,7 @@ applications, and to alter it and redistribute it freely, subject to the followi
 
 
 ==============================================================================
-DuckDB including bundled third-party sources v2.0.0 d54cbbe3df17e8e5ce68312f483b4155836112aa — third_party/re2/AUTHORS
+DuckDB including bundled third-party sources v2.0.1 8d78114e90a53823803660bf821f6073ac87da8c — third_party/re2/AUTHORS
 ==============================================================================
 # This is the official list of RE2 authors for copyright purposes.
 # This file is distinct from the CONTRIBUTORS files.
@@ -17537,7 +17673,7 @@ Stefano Rivera <stefano.rivera@gmail.com>
 
 
 ==============================================================================
-DuckDB including bundled third-party sources v2.0.0 d54cbbe3df17e8e5ce68312f483b4155836112aa — third_party/re2/LICENSE
+DuckDB including bundled third-party sources v2.0.1 8d78114e90a53823803660bf821f6073ac87da8c — third_party/re2/LICENSE
 ==============================================================================
 // Copyright (c) 2009 The RE2 Authors. All rights reserved.
 //
@@ -17569,14 +17705,14 @@ DuckDB including bundled third-party sources v2.0.0 d54cbbe3df17e8e5ce68312f483b
 
 
 ==============================================================================
-DuckDB including bundled third-party sources v2.0.0 d54cbbe3df17e8e5ce68312f483b4155836112aa — third_party/ska_sort/LICENSE
+DuckDB including bundled third-party sources v2.0.1 8d78114e90a53823803660bf821f6073ac87da8c — third_party/ska_sort/LICENSE
 ==============================================================================
           Copyright Malte Skarupke 2016.
  Distributed under the Boost Software License, Version 1.0.
     (See http://www.boost.org/LICENSE_1_0.txt)
 
 ==============================================================================
-DuckDB including bundled third-party sources v2.0.0 d54cbbe3df17e8e5ce68312f483b4155836112aa — third_party/skiplist/LICENSE
+DuckDB including bundled third-party sources v2.0.1 8d78114e90a53823803660bf821f6073ac87da8c — third_party/skiplist/LICENSE
 ==============================================================================
 MIT License
 
@@ -17602,7 +17738,7 @@ SOFTWARE.
 
 
 ==============================================================================
-DuckDB including bundled third-party sources v2.0.0 d54cbbe3df17e8e5ce68312f483b4155836112aa — third_party/snappy/LICENSE
+DuckDB including bundled third-party sources v2.0.1 8d78114e90a53823803660bf821f6073ac87da8c — third_party/snappy/LICENSE
 ==============================================================================
 Copyright 2011, Google Inc.
 All rights reserved.
@@ -17661,7 +17797,7 @@ Some of the benchmark data in testdata/ is licensed differently:
 
 
 ==============================================================================
-DuckDB including bundled third-party sources v2.0.0 d54cbbe3df17e8e5ce68312f483b4155836112aa — third_party/tdigest/LICENSE
+DuckDB including bundled third-party sources v2.0.1 8d78114e90a53823803660bf821f6073ac87da8c — third_party/tdigest/LICENSE
 ==============================================================================
                                  Apache License
                            Version 2.0, January 2004
@@ -17866,7 +18002,7 @@ DuckDB including bundled third-party sources v2.0.0 d54cbbe3df17e8e5ce68312f483b
    limitations under the License.
 
 ==============================================================================
-DuckDB including bundled third-party sources v2.0.0 d54cbbe3df17e8e5ce68312f483b4155836112aa — third_party/tdigest/NOTICES
+DuckDB including bundled third-party sources v2.0.1 8d78114e90a53823803660bf821f6073ac87da8c — third_party/tdigest/NOTICES
 ==============================================================================
 The Java version of the t-digest was originally authored by Ted Dunning
 
@@ -17876,7 +18012,7 @@ The C++ version herein is a derivative of the Java version.  It was written by D
 The main modifications are 1) higher performance multi- t-digest merging and 2) faster quantile() and cdf() computation.
 
 ==============================================================================
-DuckDB including bundled third-party sources v2.0.0 d54cbbe3df17e8e5ce68312f483b4155836112aa — third_party/thrift/thrift/LICENSE
+DuckDB including bundled third-party sources v2.0.1 8d78114e90a53823803660bf821f6073ac87da8c — third_party/thrift/thrift/LICENSE
 ==============================================================================
 
                                  Apache License
@@ -18120,7 +18256,7 @@ For the lib/nodejs/lib/thrift/json_parse.js:
 
 
 ==============================================================================
-DuckDB including bundled third-party sources v2.0.0 d54cbbe3df17e8e5ce68312f483b4155836112aa — third_party/utf8proc/LICENSE
+DuckDB including bundled third-party sources v2.0.1 8d78114e90a53823803660bf821f6073ac87da8c — third_party/utf8proc/LICENSE
 ==============================================================================
 ## utf8proc license ##
 
@@ -18218,7 +18354,7 @@ trademarks mentioned herein are the property of their respective owners.
 
 
 ==============================================================================
-DuckDB including bundled third-party sources v2.0.0 d54cbbe3df17e8e5ce68312f483b4155836112aa — third_party/vergesort/LICENSE
+DuckDB including bundled third-party sources v2.0.1 8d78114e90a53823803660bf821f6073ac87da8c — third_party/vergesort/LICENSE
 ==============================================================================
 The MIT License (MIT)
 
@@ -18244,7 +18380,7 @@ THE SOFTWARE.
 
 
 ==============================================================================
-DuckDB including bundled third-party sources v2.0.0 d54cbbe3df17e8e5ce68312f483b4155836112aa — third_party/yyjson/LICENSE
+DuckDB including bundled third-party sources v2.0.1 8d78114e90a53823803660bf821f6073ac87da8c — third_party/yyjson/LICENSE
 ==============================================================================
 MIT License
 
@@ -18269,7 +18405,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ==============================================================================
-DuckDB including bundled third-party sources v2.0.0 d54cbbe3df17e8e5ce68312f483b4155836112aa — third_party/zstd/LICENSE
+DuckDB including bundled third-party sources v2.0.1 8d78114e90a53823803660bf821f6073ac87da8c — third_party/zstd/LICENSE
 ==============================================================================
 BSD License
 
